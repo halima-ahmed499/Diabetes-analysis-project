@@ -14,6 +14,9 @@ I used **Microsoft Excel** for data preparation, cleaning, and preliminary analy
 
 The project demonstrates my ability to transform raw healthcare data into meaningful insights through data cleaning, exploratory analysis, KPI development, and visual storytelling.
 
+Data source
+Pima Indians Diabetes Database, publicly available on Kaggle. The dataset was originally collected by the National Institute of Diabetes and Digestive and Kidney Diseases
+
 ## 2. Project Objectives
 
 The main objectives were to:
@@ -48,7 +51,6 @@ It contains the following variables:
 - Records retained after cleaning: 768
 - Variables: 9
 
-*Note: The dataset was described as containing anonymised records associated with University of Ilorin Teaching Hospital and General Hospital Offa. Its original provenance should be independently verified before presenting it as an official hospital dataset.*
 
 ## 4. Data Preparation and Cleaning – Microsoft Excel
 
